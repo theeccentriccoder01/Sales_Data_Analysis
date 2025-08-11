@@ -1,0 +1,31 @@
+Date,Product,Category,Sales,Quantity,Region
+2023-01-15,Laptop,Electronics,1200,2,North
+2023-01-16,Coffee Maker,Home & Kitchen,89,1,South
+2023-01-17,Smartphone,Electronics,899,1,East
+2023-01-18,Desk Chair,Furniture,156,1,West
+2023-01-19,Headphones,Electronics,79,2,North
+2023-01-20,Microwave,Home & Kitchen,245,1,South
+2023-02-01,Tablet,Electronics,399,1,East
+2023-02-02,Bookshelf,Furniture,199,1,West
+2023-02-03,Wireless Mouse,Electronics,29,3,North
+2023-02-04,Blender,Home & Kitchen,67,1,South
+2023-02-05,Monitor,Electronics,299,1,East
+2023-02-06,Office Desk,Furniture,289,1,West
+2023-03-01,Gaming Keyboard,Electronics,119,1,North
+2023-03-02,Toaster,Home & Kitchen,45,1,South
+2023-03-03,Webcam,Electronics,89,2,East
+2023-03-04,Dining Table,Furniture,456,1,West
+2023-03-05,Printer,Electronics,189,1,North
+2023-03-06,Air Fryer,Home & Kitchen,129,1,South
+2023-03-07,External Hard Drive,Electronics,99,1,East
+2023-03-08,Wardrobe,Furniture,599,1,West
+2023-04-01,Smartwatch,Electronics,249,1,North
+2023-04-02,Rice Cooker,Home & Kitchen,78,1,South
+2023-04-03,USB Cable,Electronics,15,5,East
+2023-04-04,Sofa,Furniture,899,1,West
+2023-04-05,Router,Electronics,89,1,North
+2023-04-06,Vacuum Cleaner,Home & Kitchen,199,1,South
+2023-04-07,Graphics Card,Electronics,599,1,East
+2023-04-08,Bed Frame,Furniture,399,1,West
+2023-05-01,Power Bank,Electronics,39,2,North
+2023-05-02,Food Processor,Home & Kitchen,156,1,South
